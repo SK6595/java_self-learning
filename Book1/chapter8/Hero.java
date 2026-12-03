@@ -3,7 +3,7 @@ public class Hero {
   String name; // 名前の宣言
   int hp; // HPの宣言
   // 操作の定義
-  public void attack() {...}
+  public void attack() {}
   public void sleep() {
     // 自分自身のhpフィールド
     // thisは特別に準備された変数で 自分自身のインスタンスを意味する
