@@ -21,17 +21,22 @@ public class Main {
     // h.sword = s;
     // System.out.println("現在の武器は" + h.sword.name);
 
-    Hero h1 = new Hero();
-    h1.name = "ミナト";
-    h1.hp = 100;
-    Hero h2 = new Hero();
-    h2.name = "アサカ"
-    h2.hp = 100;
-    Wizard w = new Wizard();
-    w.name = "スガワラ"
-    w.hp = 50;
-    w.heal(h1); // ミナトを回復させる（HP: 100 →　110）
-    w.heal(h2); // アサカを回復させる（HP: 100 →　110）
-    w.heal(h2); // アサカを回復させる（HP: 100 →　110）
+    // Hero h1 = new Hero();
+    // h1.name = "ミナト";
+    // h1.hp = 100;
+    // Hero h2 = new Hero();
+    // h2.name = "アサカ"
+    // h2.hp = 100;
+    // Wizard w = new Wizard();
+    // w.name = "スガワラ"
+    // w.hp = 50;
+    // w.heal(h1); // ミナトを回復させる（HP: 100 →　110）
+    // w.heal(h2); // アサカを回復させる（HP: 100 →　110）
+    // w.heal(h2); // アサカを回復させる（HP: 100 →　110）
+    
+    // Stringクラスはnewする時 ついでに追加情報を指定できる特別な仕組みに対応している
+    // Stringはインスタンスが生成された直後に 追加情報を自分自身の中に書き込む
+    String s = new String("こんにちは");
+    System.out.println(s);
   }
 }
