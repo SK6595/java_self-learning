@@ -8,4 +8,15 @@ public class Hero {
     System.out.println(this.name + "は攻撃した!");
     System.out.println("敵に5ポイントのダメージを与えた!");
   }
+  // 以前からあったコンストラクタ①
+  public Hero(String name) {
+    this.hp = 100;
+    this.name = name;
+  }
+  // 新しく作ったコンストラクタ②
+  public Hero() {
+    this.hp = 100;
+    // ダミーの名前を設定する
+    this.name = "ダミー";
+  }
 }
