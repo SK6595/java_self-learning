@@ -11,4 +11,8 @@ public class SuperHero extends Hero {
     this.flying = false;
     System.out.println("着地した!");
   }
+  // 親クラスにも定義してあるが、子クラスで再定義（上書き）するメソッド
+  public void run() {
+    System.out.println(this.name + "は撤退した");
+  }
 }
