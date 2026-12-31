@@ -15,4 +15,14 @@ public class SuperHero extends Hero {
   public void run() {
     System.out.println(this.name + "は撤退した");
   }
+  public void attack(Matango m) {
+    // 親インスタンス部分のattack()を呼び出し
+    // superとは、今より1つ内側のインスタンス部分を表す予約語である
+    // superを利用すれば、親インスタンス部分のメソッドやフィールドに子インスタンス部分からアクセスできる
+    super.attack(m);
+    if (this.flying) {
+      // 親インスタンス部分のattack()を呼び出し
+      super.attack(m);
+    }
+  }
 }
